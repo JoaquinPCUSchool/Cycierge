@@ -1,13 +1,26 @@
+# Python
 __pycache__/
 *.pyc
+
+# Recordings / media captured by the dashboard (may show people - never commit)
 *.avi
-*.sql
-.htpasswd
-config.php
+raspberry-pi/VideoCapture/
+
+# Secrets and local config
 *.env
+config.php
+.htpasswd
+secrets.h
+*.sql
+!database/schema.sql
 
+# IDE / OS
 .idea/
+.vscode/
+.DS_Store
+Thumbs.db
 
+# Android build output
 .gradle/
 build/
 local.properties

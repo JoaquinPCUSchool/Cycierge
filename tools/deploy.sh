@@ -6,7 +6,7 @@ APP=~/Desktop/SourceCode          # where the dashboard runs from (VideoCapture/
 cd "$REPO" && git pull
 sudo rsync -a --no-owner --no-group "$REPO/php/cycierge/" "$WEB/"
 mkdir -p "$APP"
-cd "$REPO/Raspberry pi"
+cd "$REPO/raspberry-pi"
 cp Main.py report_view.py cy_theme.py cycierge.png run_dashboard.sh install_shortcut.sh "$APP/"
 bash "$APP/install_shortcut.sh"
 echo "deployed - close the old dashboard window, then double-click the CyCierge Dashboard icon"
