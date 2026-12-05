@@ -4,11 +4,13 @@ CyCierge is a door-access and monitoring system for rented rooms. Each room has 
 
 This repository holds the complete source code for the system described in our paper.
 
-> **Paper:** CYCIERGE: A LOCAL-FIRST MOBILE-CONTROLLED ACCESS AND
-VISITOR MONITORING SYSTEM FOR SERVICED APARTMENTS USING
-ESP32-CAM AND RASPBERRY PI 5 <!-- TODO: full title, authors, institution, year, DOI/URL -->
+> **Paper:** CYCIERGE: A LOCAL-FIRST MOBILE-CONTROLLED ACCESS AND VISITOR MONITORING SYSTEM FOR SERVICED APARTMENTS USING ESP32-CAM AND RASPBERRY PI 5
 > 
 >**Authors:** Aguinaldo, Christian G., Pascua, Christian Andrei, Samson, Antonio Joaquin O., Suarez, Joash T.
+>
+> **Institution:** Philippine Christian University Dasmariñas Campus, College Of Informatics
+>
+> **Year:** 2025-2026
 
 
 ## How the system fits together
