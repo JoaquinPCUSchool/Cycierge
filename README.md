@@ -7,7 +7,7 @@ This repository holds the complete source code for the system described in our p
 > **Paper:** CYCIERGE: A LOCAL-FIRST MOBILE-CONTROLLED ACCESS AND
 VISITOR MONITORING SYSTEM FOR SERVICED APARTMENTS USING
 ESP32-CAM AND RASPBERRY PI 5 <!-- TODO: full title, authors, institution, year, DOI/URL -->
->
+>**Authors:** Aguinaldo, Christian G., Pascua, Christian Andrei, Samson, Antonio Joaquin O., Suarez, Joash T.
 > **Citation:** <!-- TODO: paste the BibTeX or APA entry here once the paper is final -->
 
 ## How the system fits together
