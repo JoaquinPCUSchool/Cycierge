@@ -4,7 +4,9 @@ CyCierge is a door-access and monitoring system for rented rooms. Each room has 
 
 This repository holds the complete source code for the system described in our paper.
 
-> **Paper:** <!-- TODO: full title, authors, institution, year, DOI/URL -->
+> **Paper:** CYCIERGE: A LOCAL-FIRST MOBILE-CONTROLLED ACCESS AND
+VISITOR MONITORING SYSTEM FOR SERVICED APARTMENTS USING
+ESP32-CAM AND RASPBERRY PI 5 <!-- TODO: full title, authors, institution, year, DOI/URL -->
 >
 > **Citation:** <!-- TODO: paste the BibTeX or APA entry here once the paper is final -->
 
@@ -40,12 +42,12 @@ This repository holds the complete source code for the system described in our p
 
 ## Hardware
 
-- Raspberry Pi (web server, MySQL, dashboard) <!-- TODO: exact model -->
+- Raspberry Pi 5 (web server, MySQL, dashboard)
 - ESP32 board and Arduino Nano per door (serial link 9600 baud: ESP32 GPIO 26/27 ↔ Nano D3/D4)
 - Relay module and electric lock <!-- TODO: exact lock and relay model -->
 - IR sensor on Nano `A4`, relay on `A5`, battery divider on `A6` (R1 = 30 kΩ, R2 = 7.5 kΩ)
 - AI-Thinker ESP32-CAM, one per room
-- Battery pack <!-- TODO: chemistry, cell count and capacity; the percent table in nano.ino is an example 3S LiPo curve -->
+- 4S LiPo Battery pack
 
 Per-door calibration is in `firmware/nano/nano.ino` (`CAL` constant, with the values used for door 1 and door 2).
 
@@ -73,7 +75,7 @@ Open each sketch in the Arduino IDE. In every sketch folder that has a `secrets.
 
 Static IP plan used in the sketches (last octet, 192.168.0.x): room 1 → 111 / 112 / 113, room 2 → 121 / 122 / 123, for tenant / Pi / admin respectively.
 
-**Camera sketches.** The folder contains several ESP32-CAM versions from our development. <!-- TODO: state which one is the final version used in the experiments, e.g. "ESP32CAM_stream is the final version; the others are earlier iterations". -->
+**Camera sketches.** The folder contains several ESP32-CAM versions from our development. ESP32CAM-NEW is the final version; the others are earlier iterations
 
 ### 3. Pi dashboard
 
