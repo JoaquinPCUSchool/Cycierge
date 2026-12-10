@@ -78,7 +78,7 @@ Open each sketch in the Arduino IDE. In every sketch folder that has a `secrets.
 
 Static IP plan used in the sketches (last octet, 192.168.0.x): room 1 → 111 / 112 / 113, room 2 → 121 / 122 / 123, for tenant / Pi / admin respectively.
 
-**Camera sketches.** The folder contains several ESP32-CAM versions from our development. ESP32CAM-NEW is the final version; the others are earlier iterations
+**Camera sketches.** The folder contains several ESP32-CAM versions from our development. ESP32CAM-NEW is the final version; the others are earlier iterations.
 
 ### 3. Pi dashboard
 
@@ -98,5 +98,3 @@ See [`android-admin/README.md`](android-admin/README.md). Copy `Config.kt.exampl
 - No credentials are stored in this repository. Database and admin credentials live in `/etc/cycierge/config.php` on the Pi, and Wi-Fi credentials in the git-ignored `secrets.h`.
 - Tenant and admin passwords are stored as bcrypt hashes. Login attempts are throttled.
 - This is a research prototype. It has not had an independent security audit and should not protect real premises without further hardening.
-
-<!-- TODO: choose a license (for example MIT, Apache-2.0, or CC BY 4.0 for the documentation) and add a LICENSE file. Check your school's policy on student work first. -->
