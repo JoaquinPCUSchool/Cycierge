@@ -4,8 +4,4 @@ The system uses one MySQL/MariaDB database (name set in `/etc/cycierge/config.ph
 
 `TBLUSER` (tenants, per-room state), `TBLLOGS` (activity log), `TBLSTAYS` and `TBLRECORD` (stay history), `TBLDAILY` (daily report data), `LOGIN_ATTEMPTS` (login throttle).
 
-<!-- TODO: add schema.sql. Export it from the working Pi with no data in it:
-
-     mysqldump --no-data --skip-comments -u <user> -p <database> > database/schema.sql
-
-     Check the file has no user data or passwords before committing. -->
+The full schema (no data) is in [`schema.sql`](schema.sql). Import it with: `mysql -u <user> -p <database> < schema.sql`
