@@ -47,7 +47,7 @@ This repository holds the complete source code for the system described in our p
 
 - Raspberry Pi 5 (web server, MySQL, dashboard)
 - ESP32 board and Arduino Nano per door (serial link 9600 baud: ESP32 GPIO 26/27 ↔ Nano D3/D4)
-- Relay module and electric lock <!-- TODO: exact lock and relay model -->
+- 1 Channel 10V 5A Relay module and 12V DC Electric Rim Lock
 - IR sensor on Nano `A4`, relay on `A5`, battery divider on `A6` (R1 = 30 kΩ, R2 = 7.5 kΩ)
 - AI-Thinker ESP32-CAM, one per room
 - 4S LiPo Battery pack
@@ -98,7 +98,5 @@ See [`android-admin/README.md`](android-admin/README.md). Copy `Config.kt.exampl
 - No credentials are stored in this repository. Database and admin credentials live in `/etc/cycierge/config.php` on the Pi, and Wi-Fi credentials in the git-ignored `secrets.h`.
 - Tenant and admin passwords are stored as bcrypt hashes. Login attempts are throttled.
 - This is a research prototype. It has not had an independent security audit and should not protect real premises without further hardening.
-
-## License
 
 <!-- TODO: choose a license (for example MIT, Apache-2.0, or CC BY 4.0 for the documentation) and add a LICENSE file. Check your school's policy on student work first. -->
