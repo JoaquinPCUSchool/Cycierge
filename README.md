@@ -50,7 +50,7 @@ This repository holds the complete source code for the system described in our p
 - 1 Channel 10V 5A Relay module and 12V DC Electric Rim Lock
 - IR sensor on Nano `A4`, relay on `A5`, battery divider on `A6` (R1 = 30 kΩ, R2 = 7.5 kΩ)
 - AI-Thinker ESP32-CAM, one per room
-- 4S LiPo Battery pack
+- 3S Li-Po Battery pack
 
 Per-door calibration is in `firmware/nano/nano.ino` (`CAL` constant, with the values used for door 1 and door 2).
 
